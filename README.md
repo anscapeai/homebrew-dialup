@@ -5,4 +5,4 @@ brew install anscapeai/dialup/dialup
 dialup login
 ```
 
-Or without Homebrew: `curl -fsSL https://anscape.com/install.sh | sh`. More at https://anscape.com.
+Or without Homebrew: `curl -fsSL https://dialup.sh/install.sh | sh`. More at https://dialup.sh.
