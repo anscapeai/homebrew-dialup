@@ -2,28 +2,28 @@
 class Dialup < Formula
   desc "Message people and groups from your terminal, Claude Code and Codex"
   homepage "https://dialup.sh"
-  version "0.8.0"
+  version "0.8.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://dialup.sh/download/0.8.0/dialup-darwin-arm64.tar.gz"
-      sha256 "9f9a109269bbb944c0c48e0244612a0278ddfde48b712344cc09a675778c5314"
+      url "https://dialup.sh/download/0.8.1/dialup-darwin-arm64.tar.gz"
+      sha256 "dfe1651c9d05443887d7833526088b3c52d345cb879faf6d3ba9510dd6225b4f"
     end
     on_intel do
-      url "https://dialup.sh/download/0.8.0/dialup-darwin-x64.tar.gz"
-      sha256 "f25a619f52e8a6df73c9e96e8816b96a39f312375792c77beaa767a3101b7a60"
+      url "https://dialup.sh/download/0.8.1/dialup-darwin-x64.tar.gz"
+      sha256 "a66f0feb2e5f72c5852e6de134660dedd06de0556ee3a897433fb2293f186c31"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dialup.sh/download/0.8.0/dialup-linux-arm64.tar.gz"
-      sha256 "aaf04354232394cfe99fc853f76aca3ed0a2fcaacf95022e3a286a45b0dc3a4d"
+      url "https://dialup.sh/download/0.8.1/dialup-linux-arm64.tar.gz"
+      sha256 "3ab8a60d4ed9bc5b094a18ca01de7b3b4811ea97ebf74631118bef649745b9b2"
     end
     on_intel do
-      url "https://dialup.sh/download/0.8.0/dialup-linux-x64.tar.gz"
-      sha256 "67a9ff1c432ff7d227bc8c5dfdfaf6ae5f7e2febb7405ce5fa8fcbc31213fb52"
+      url "https://dialup.sh/download/0.8.1/dialup-linux-x64.tar.gz"
+      sha256 "022262c82fb84a954edda662094bebbe56f2dcc3029162576a5aeaef529091d8"
     end
   end
 
